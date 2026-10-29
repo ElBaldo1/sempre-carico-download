@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="it">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#14533F">
+    <meta name="description" content="Prova la prima versione di SempreCarico per Android. Inserisci la password ricevuta e scarica l’app.">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+    <meta name="referrer" content="no-referrer">
+    <title>Scarica l’app · SempreCarico</title>
+    <link rel="icon" href="assets/logo.png" type="image/png">
+    <link rel="stylesheet" href="assets/style.css">
+    <script type="module" src="assets/download.js"></script>
+  </head>
+  <body>
+    <main class="download-card">
+      <div class="eyebrow"><span class="status-dot" aria-hidden="true"></span> PRIMA RELEASE · ACCESSO SU INVITO</div>
+      <img class="logo" src="assets/logo.png" alt="SempreCarico — Passaggi e spedizioni per camion" width="280" height="210">
+      <h1>Il prossimo carico<br>è sulla tua strada.</h1>
+      <p class="intro">Prova SempreCarico e aiutaci a migliorare<br class="desktop-break"> il viaggio, un carico alla volta.</p>
+      <div class="file-info"><span>Android</span><span aria-hidden="true">·</span><span id="file-size">File APK</span></div>
+
+      <form id="download-form" aria-busy="false">
+        <label for="password">Password di accesso</label>
+        <div class="password-field">
+          <input id="password" name="password" type="password" required autocomplete="off" autocapitalize="none" spellcheck="false" aria-describedby="password-help download-status" placeholder="Inserisci la password ricevuta">
+          <button class="visibility-button" id="toggle-password" type="button" aria-label="Mostra password" aria-pressed="false">Mostra</button>
+        </div>
+        <p class="field-help" id="password-help">Usa la password che ti è stata condivisa per il test.</p>
+        <button class="download-button" id="download-button" type="submit" disabled>
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>
+          <span id="button-label">Scarica app</span>
+        </button>
+        <progress id="download-progress" max="100" value="0" aria-label="Avanzamento download" hidden></progress>
+        <p id="download-status" class="download-status" role="status" aria-live="polite" aria-atomic="true">Preparazione del download…</p>
+        <a id="save-again" class="save-again" hidden>Salva di nuovo l’APK</a>
+      </form>
+      <noscript><p class="error">Attiva JavaScript nel browser per sbloccare e scaricare l’app.</p></noscript>
+
+      <details>
+        <summary>Come installarla su Android</summary>
+        <ol>
+          <li>Inserisci la password e premi <strong>Scarica app</strong>.</li>
+          <li>Apri <strong>sempre-carico.apk</strong> dalla cartella Download.</li>
+          <li>Se Android lo richiede, consenti al browser di installare questa app e conferma l’installazione. Puoi poi disattivare il permesso.</li>
+        </ol>
+        <p>È una versione di test per Android. Su iPhone il file APK non si può installare.</p>
+      </details>
+      <footer>Grazie per essere tra i primi a bordo.</footer>
+    </main>
+  </body>
+</html>

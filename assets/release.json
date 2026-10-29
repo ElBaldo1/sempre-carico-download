@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "file": "assets/sempre-carico-0ff83c12667311d9.enc",
+  "filename": "sempre-carico.apk",
+  "bytes": 73587399,
+  "sha256": "c6dcc5787bf30f89b038cd6e0b040fd6f116f40a5bc85e2ac4827471df1d2d9d",
+  "iterations": 600000,
+  "salt": "cZHM8GYXxHu5Ai2xSnJFJQ==",
+  "iv": "5rHdd1/bt67CjeVZ",
+  "check": {
+    "iv": "oBjT0Pn/34vwTP4e",
+    "data": "vfNDJtoLITrDcg575Q9PgAUL/+yMG+R7wY652liYN0oCrcdrvCWJ6ubmraG+WqRd"
+  }
+}
